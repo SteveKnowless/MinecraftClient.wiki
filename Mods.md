@@ -10,15 +10,13 @@
 | [NEI Integration](http://minecraft.curseforge.com/mc-mods/225251-nei-integration) | 1.0.11 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.0.17 | 
 | [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.0.9 | 
-| [Additional Pipes](https://github.com/tcooc/AdditionalPipesBC/releases) | 4.6.0 | 
 | [IndustrialCraft 2](http://jenkins.ic2.player.to/) | 2.2.757 | 
 | [Forestry](http://jenkins.ic2.player.to/) | 3.6.3.20 | 
 | [CompactSolars](http://files.minecraftforge.net/CompactSolars/) | 4.4.39.315 | 
-| [Advanced Solar Panels](http://forum.industrial-craft.net/index.php?page=Thread&threadID=3291) | 3.5.1 | 
 | [Iron Chests](http://minecraft.curseforge.com/mc-mods/228756-iron-chests) | 6.0.62.742 | 
 | [Pam's HarvestCraft](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10j | 
 | [Pam's Get all the Seeds!](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10a | 
-| [DrZhark's Mo'Creatures Mod](http://mocreatures.org/home) | 6.3.1 | 
+| [Mo'Creatures Mod](http://mocreatures.org/home) | 6.3.1 | 
 | [CustomMobSpawner](http://mocreatures.org/home) | 3.3.0 | 
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Treecapitator](http://minecraft.curseforge.com/mc-mods/59216-treecapitator) | 2.04 | 
