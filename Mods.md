@@ -1,4 +1,4 @@
-	#### Client and Sever
+#### Client and Sever
 
 | Mod           | Version       |
 | ------------- |-------------:|
