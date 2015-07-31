@@ -56,6 +56,7 @@
 | [The Twilight Forest](http://minecraft.curseforge.com/mc-mods/227639-the-twilight-forest) | 2.3.7 | 
 | [Thaumcraft](http://minecraft.curseforge.com/mc-mods/223628-thaumcraft) | 4.2.3.5 | 
 | [Witchery](http://minecraft.curseforge.com/mc-mods/69673-witchery) | 0.24.1 | 
+| [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
 		
 #### Client Only 
 
@@ -66,14 +67,6 @@
 | [ArmorStatusHUD](http://minecraft.curseforge.com/mc-mods/225564-armorstatushud) | 1.28 | 
 | [StatusEffectHUD](http://minecraft.curseforge.com/mc-mods/225566-statuseffecthud) | 1.27 | 
 
----
-
-
-#### Server Only
-
-| Mod           | Version       |
-| ------------- |-------------:|
-| [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
 ---
 
 	
