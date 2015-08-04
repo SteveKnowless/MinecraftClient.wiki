@@ -7,8 +7,7 @@ Welcome to the MinecraftClient wiki!
 2) Copy Minecraft.exe to a Launch Location if you want to use the custom name load
 	If not, then just open Minecraft from your installed location
 
-3) In the Minecraft Launcher Select the version on Release for Forge
-	Release 1.7.10-Forge 10.13.2.1291
+3) In the Minecraft Launcher Select the latest version on Release for Forge	
 
 4) Edit Profile to Inculde JVM Arguments to use 1GB of RAM
   
