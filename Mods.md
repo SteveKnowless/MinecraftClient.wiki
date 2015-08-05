@@ -55,11 +55,11 @@
 | [Thaumcraft](http://minecraft.curseforge.com/mc-mods/223628-thaumcraft) | 4.2.3.5 | 
 | [Witchery](http://minecraft.curseforge.com/mc-mods/69673-witchery) | 0.24.1 | 
 | [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
-| [MineFactoryReloaded](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.2.9 | 
-| [Extra Utilities](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
-| [Simply Jetpacks](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.5.1 | 
-| [WAILAPlugins](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.0 | 
-| [Nether Ores](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 2.3.1 |
+| [MineFactoryReloaded](http://www.curse.com/mc-mods/minecraft/minefactory-reloaded) | 1.2.9 | 
+| [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | 1.1 | 
+| [Simply Jetpacks](http://www.curse.com/mc-mods/minecraft/simply-jetpacks) | 1.5.1 | 
+| [WAILAPlugins](http://www.curse.com/mc-mods/minecraft/226119-waila-plugins) | 1.0 | 
+| [Nether Ores](http://www.curse.com/mc-mods/minecraft/netherores) | 2.3.1 |
 | [EnbderCore](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 0.1.15 |
 | [COFHLib](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) |  1.0.3 |
 
