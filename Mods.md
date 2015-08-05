@@ -55,14 +55,15 @@
 | [Thaumcraft](http://minecraft.curseforge.com/mc-mods/223628-thaumcraft) | 4.2.3.5 | 
 | [Witchery](http://minecraft.curseforge.com/mc-mods/69673-witchery) | 0.24.1 | 
 | [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
-Added MineFactoryReloaded 2.8.0
-Added Extra Utilities 1.2.9
-Added Simply Jetpacks 1.5.1
-Added WAILAPlugins 1.0
-Added Nether Ores 2.3.1
-Added EnbderCore 0.1.15
-Added COFHLib 1.0.3
-		
+| [MineFactoryReloaded](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.2.9 | 
+| [Extra Utilities](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
+| [Simply Jetpacks](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.5.1 | 
+| [WAILAPlugins](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.0 | 
+| [Nether Ores](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 2.3.1 |
+| [EnbderCore](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 0.1.15 |
+| [COFHLib](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) |  1.0.3 |
+
+
 #### Client Only 
 
 | Mod           | Version       |
