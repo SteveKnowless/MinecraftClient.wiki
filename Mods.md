@@ -39,6 +39,7 @@
 | [Simply Jetpacks](http://www.curse.com/mc-mods/minecraft/simply-jetpacks) | 1.5.1 | 
 | [Solar Flux](http://minecraft.curseforge.com/mc-mods/223548-solar-flux) | 0.8 | 
 | [Thermal Dynamics](http://minecraft.curseforge.com/mc-mods/227443-thermal-dynamics) | 1.1.0 |
+| [Thermal Casting](http://www.curse.com/mc-mods/minecraft/228537-thermal-casting) | 0.0.3 |
 | [Thermal Expansion](http://minecraft.curseforge.com/mc-mods/69163-thermalexpansion) | 4.0.3 | 
 | [Thermal Foundation](http://minecraft.curseforge.com/mc-mods/222880-thermal-foundation) | 1.2.0 | 
 | [Thermal Smeltery](http://www.curse.com/mc-mods/minecraft/227661-thermal-smeltery) | 1.2.1 | 
