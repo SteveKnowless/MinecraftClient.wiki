@@ -5,8 +5,6 @@
 | [Forge](http://files.minecraftforge.net/) | 10.13.4.1492 |
 | [Baubles](http://www.curse.com/mc-mods/minecraft/227083-baubles) | 1.0.1.10 |
 | [Bibliocraft](http://www.bibliocraftmod.com/) | 1.10.5 | 
-| [BiblioWoods[Forestry]](http://www.bibliocraftmod.com/) | 1.7 | 
-| [Binnie's Mods](http://minecraft.curseforge.com/mc-mods/223525-binnies-mods) | 2.0 Pre14 | 
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.0.17 | 
 | [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.0.9 | 
@@ -21,11 +19,8 @@
 | [EnderCore](http://minecraft.curseforge.com/mc-mods/231868-endercore) | 0.1.15 |
 | [EnderTech](http://www.curse.com/mc-mods/minecraft/223428-endertech) | 0.3.2.388 |
 | [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | 1.1 | 
-| [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | 1.1 | 
-| [Forestry](http://jenkins.ic2.player.to/) | 3.6.3.20 | 
 | [Iron Chests](http://minecraft.curseforge.com/mc-mods/228756-iron-chests) | 6.0.62.742 | 
-| [Jabba](http://minecraft.curseforge.com/mc-mods/73510-jabba) | 1.2.1a |
-| [Magic Bees](http://minecraft.curseforge.com/mc-mods/65764-magic-bees) | 2.3.3 |  
+| [Jabba](http://minecraft.curseforge.com/mc-mods/73510-jabba) | 1.2.1a |  
 | [MalisisCore](http://minecraft.curseforge.com/mc-mods/223896-malisiscore) | 0.12.5 | 
 | [MalisisDoors](http://minecraft.curseforge.com/mc-mods/223891-malisisdoors/files) | 1.9.3 | 
 | [Mantle](http://minecraft.curseforge.com/mc-mods/74924-mantle) | 0.3.2 | 
