@@ -8,7 +8,6 @@
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.0.17 | 
 | [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.0.9 | 
-| [Chest Transporter](http://minecraft.curseforge.com/mc-mods/78778-chest-transporter) | 2.0.3 | 
 | [CodeChickenCore](http://chickenbones.net/Pages/links.html) | 1.0.7.46| 
 | [CoFH Core](http://minecraft.curseforge.com/mc-mods/69162-cofhcore) | 3.0.3 | 
 | [COFHLib](http://www.curse.com/mc-mods/minecraft/220333-cofhlib) | 1.0.3 |
