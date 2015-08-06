@@ -15,7 +15,6 @@
 | [Colourful Portals](http://minecraft.curseforge.com/mc-mods/65950-colourful_portals_mod) | 1.4.3 | 
 | [CustomMobSpawner](http://mocreatures.org/home) | 3.3.0 | 
 | [Enchanting Plus](http://minecraft.curseforge.com/mc-mods/59413-enchanting-plus) | 3.0.2 | 
-| [EnderStorage](http://chickenbones.net/Pages/links.html) | 1.4.7.36 | 
 | [EnderCore](http://minecraft.curseforge.com/mc-mods/231868-endercore) | 0.1.15 |
 | [EnderTech](http://www.curse.com/mc-mods/minecraft/223428-endertech) | 0.3.2.388 |
 | [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | 1.1 | 
