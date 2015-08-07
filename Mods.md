@@ -16,7 +16,6 @@
 | [Enchanting Plus](http://minecraft.curseforge.com/mc-mods/59413-enchanting-plus) | 3.0.2 | 
 | [EnderCore](http://minecraft.curseforge.com/mc-mods/231868-endercore) | 0.1.15 |
 | [EnderTech](http://www.curse.com/mc-mods/minecraft/223428-endertech) | 0.3.2.388 |
-| [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | 1.1 | 
 | [Iron Chests](http://minecraft.curseforge.com/mc-mods/228756-iron-chests) | 6.0.62.742 | 
 | [Jabba](http://minecraft.curseforge.com/mc-mods/73510-jabba) | 1.2.1a |  
 | [MalisisCore](http://minecraft.curseforge.com/mc-mods/223896-malisiscore) | 0.12.5 | 
