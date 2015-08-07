@@ -9,6 +9,7 @@
 | [Chest Transporter](http://minecraft.curseforge.com/mc-mods/78778-chest-transporter) | No Longer Needed JABBA Adds Dollys | 2.0.3 | 
 | [CompactSolars](http://files.minecraftforge.net/CompactSolars/) | Removing Industiralcraft 2 | 4.4.39.315 |
 | [EnderStorage](http://chickenbones.net/Pages/links.html) | Could not find a use for this Mod | 1.4.7.36 | 
+| [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | No Use for this Mod | 1.1 | 
 | [IndustrialCraft 2](http://jenkins.ic2.player.to/) | No Longer needed with Thermal Expansion Mod | 2.2.757 | 
 | [FastLeafDecay](http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay) | MineFactory Auto Sheers Leaves | 1.1 | 
 | [Forestry](http://jenkins.ic2.player.to/) | No Longer Needed with the use of MineFactory | 3.6.3.20 | 
