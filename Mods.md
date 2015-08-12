@@ -4,7 +4,7 @@
 | ------------- |-------------:|
 | [Forge](http://files.minecraftforge.net/) | 10.13.4.1492 |
 | [Baubles](http://www.curse.com/mc-mods/minecraft/227083-baubles) | 1.0.1.10 |
-| [Bibliocraft](http://www.bibliocraftmod.com/) | 1.10.5 | 
+| [Bibliocraft](http://www.bibliocraftmod.com/) | 1.10.6 | 
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.0.20 | 
 | [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.0.11 | 
@@ -20,7 +20,7 @@
 | [Jabba](http://minecraft.curseforge.com/mc-mods/73510-jabba) | 1.2.1a |  
 | [MalisisCore](http://minecraft.curseforge.com/mc-mods/223896-malisiscore) | 0.12.7 | 
 | [MalisisDoors](http://minecraft.curseforge.com/mc-mods/223891-malisisdoors/files) | 1.9.4 | 
-| [Mantle](http://minecraft.curseforge.com/mc-mods/74924-mantle) | 0.3.2 | 
+| [Mantle](http://minecraft.curseforge.com/mc-mods/74924-mantle) | 0.3.2a | 
 | [MineFactoryReloaded](http://www.curse.com/mc-mods/minecraft/minefactory-reloaded) | 2.8.0 | 
 | [Mo'Creatures Mod](http://mocreatures.org/home) | 6.3.1 | 
 | [NEIAddons](http://bdew.net/neiaddons/#downloads) | 1.12.11.36 | 
@@ -32,8 +32,9 @@
 | [Pam's Get all the Seeds!](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10a | 
 | [Pam's HarvestCraft](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10j | 
 | [QuantumFlux](http://minecraft.curseforge.com/mc-mods/228609-quantumflux) | 1.3.0 |
-| [Railcraft](http://minecraft.curseforge.com/mc-mods/51195-railcraft) | 9.6.1.0 | 
-| [Redstone Arsenal](http://minecraft.curseforge.com/mc-mods/70631-redstone-arsenal) | 1.1.1 | 
+| [Railcraft](http://minecraft.curseforge.com/mc-mods/51195-railcraft) | 9.7.0.0| 
+| [Redstone Arsenal](http://minecraft.curseforge.com/mc-mods/70631-redstone-arsenal) | 1.1.1 |
+| [Refined Relocation](http://minecraft.curseforge.com/mc-mods/75811-refined-relocation) | 1.0.8b | 
 | [Secret Rooms Mod](http://files.minecraftforge.net/SecretRoomsMod/) | 4.7.1.406 | 
 | [Simply Jetpacks](http://www.curse.com/mc-mods/minecraft/simply-jetpacks) | 1.5.1 | 
 | [Solar Flux](http://minecraft.curseforge.com/mc-mods/223548-solar-flux) | 0.8 | 
@@ -43,7 +44,7 @@
 | [Thermal Foundation](http://minecraft.curseforge.com/mc-mods/222880-thermal-foundation) | 1.2.0 | 
 | [Thermal Smeltery](http://www.curse.com/mc-mods/minecraft/227661-thermal-smeltery) | 1.2.1 | 
 | [TiC Tooltips](http://minecraft.curseforge.com/mc-mods/76845-tic-tooltips) | 1.2.5 | 
-| [Tinkers Construct](http://minecraft.curseforge.com/mc-mods/74072-tinkers-construct) | 1.8.6 | 
+| [Tinkers Construct](http://minecraft.curseforge.com/mc-mods/74072-tinkers-construct) | 1.8.6a | 
 | [Treecapitator](http://minecraft.curseforge.com/mc-mods/59216-treecapitator) | 2.04 | 
 | [Waila](http://minecraft.curseforge.com/mc-mods/73488-waila) | 1.5.10 | 
 | [Waila Harvestability](http://minecraft.curseforge.com/mc-mods/79287-waila-harvestability) | 1.1.2 | 
