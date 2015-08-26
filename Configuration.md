@@ -1,10 +1,10 @@
 McMyAdmin2 2.5.4.0
-	https://www.mcmyadmin.com/
+	
 	
 	
 
 ## Config File Changes 
-	McMyAdmin 2 	
+	[McMyAdmin 2](https://www.mcmyadmin.com/)	
 		Opened Router Port 25565 (Default Minecraft Port)
 		Modify server.properties
 			online-mode=false
