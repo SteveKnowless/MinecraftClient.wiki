@@ -1,4 +1,4 @@
-Welcome to the MinecraftClient wiki!
+Welcome to the Minecraft wiki!
 
 
 1) Copy Minecraft.exe to a Launch Location if you want to use the custom name load
