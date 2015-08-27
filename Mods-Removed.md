@@ -8,6 +8,7 @@
 | [Blood Magic](http://minecraft.curseforge.com/mc-mods/224791-blood-magic) | Performance issues on Lower Systems | 1.3.3 |
 | [Chest Transporter](http://minecraft.curseforge.com/mc-mods/78778-chest-transporter) | No Longer Needed JABBA Adds Dollys | 2.0.3 | 
 | [CompactSolars](http://files.minecraftforge.net/CompactSolars/) | Removing Industiralcraft 2 | 4.4.39.315 |
+| [Damage Indicators](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286538-hit-splat-damage-indicators-v3-3-2-rpg-ui-and) | Mod No Longer Maintained and no recognized on Curse | 3.2.3 | 
 | [EnderStorage](http://chickenbones.net/Pages/links.html) | Could not find a use for this Mod | 1.4.7.36 | 
 | [Extra Utilities](http://www.curse.com/mc-mods/minecraft/225561-extra-utilities) | No Use for this Mod | 1.1 | 
 | [IndustrialCraft 2](http://jenkins.ic2.player.to/) | No Longer needed with Thermal Expansion Mod | 2.2.757 | 
