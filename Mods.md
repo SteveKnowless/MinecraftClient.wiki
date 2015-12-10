@@ -1,10 +1,10 @@
 | Mod           | Version       |
 | ------------- |-------------:|
-| [Forge](http://files.minecraftforge.net/) | 10.13.4.1566 |
+| [Forge](http://files.minecraftforge.net/) | 10.13.4.1614 |
 | [ArmorStatusHUD](http://minecraft.curseforge.com/mc-mods/225564-armorstatushud) | 1.28 | 
 | [Baubles](http://www.curse.com/mc-mods/minecraft/227083-baubles) | 1.0.1.10 |
-| [Bibliocraft](http://www.curse.com/mc-mods/minecraft/228525-bookshelf) | 1.0.3.145 | 
-| [Bookshelf](http://www.bibliocraftmod.com/) | 1.11.4 | 
+| [Bibliocraft](http://www.curse.com/mc-mods/minecraft/228525-bookshelf) | 1.11.4 | 
+| [Bookshelf](http://www.bibliocraftmod.com/) | 1.0.3.146 | 
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.1.14 | 
 | [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.1.13 | 
@@ -14,7 +14,7 @@
 | [COFHLib](http://www.curse.com/mc-mods/minecraft/220333-cofhlib) | 1.0.3 |
 | [Colourful Portals](http://minecraft.curseforge.com/mc-mods/65950-colourful_portals_mod) | 1.4.3 | 
 | [CustomMobSpawner](http://mocreatures.org/home) | 3.3.0 | 
-| [Enchanting Plus](http://minecraft.curseforge.com/mc-mods/59413-enchanting-plus) | 4.0.0.54 | 
+| [Enchanting Plus](http://minecraft.curseforge.com/mc-mods/59413-enchanting-plus) | 4.0.0.67 | 
 | [EnderCore](http://minecraft.curseforge.com/mc-mods/231868-endercore) | 0.2.0.31 |
 | [EnderTech](http://www.curse.com/mc-mods/minecraft/223428-endertech) | 0.3.2.405 |
 | [InventoryTweaks](http://www.curse.com/mc-mods/minecraft/223094-inventory-tweaks) | 1.59 | 
@@ -28,13 +28,13 @@
 | [MineFactoryReloaded](http://www.curse.com/mc-mods/minecraft/minefactory-reloaded) | 2.8.0 | 
 | [Mo'Creatures Mod](http://mocreatures.org/home) | 6.3.1 | 
 | [NEIAddons](http://bdew.net/neiaddons/#downloads) | 1.12.14.40 | 
-| [NEI Integration](http://minecraft.curseforge.com/mc-mods/225251-nei-integration) | 1.0.13 | 
+| [NEI Integration](http://minecraft.curseforge.com/mc-mods/225251-nei-integration) | 1.1.0 | 
 | [Nether Ores](http://www.curse.com/mc-mods/minecraft/netherores) | 2.3.1 |
 | [NotEnoughItems](http://chickenbones.net/Pages/links.html) | 1.0.5.118 | 
 | [OpenBlocks](http://minecraft.curseforge.com/mc-mods/228816-openblocks) | 1.4.4 | 
 | [OpenModsLib](http://minecraft.curseforge.com/mc-mods/228815-openmodslib) | 0.8 | 
 | [Pam's Get all the Seeds!](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10a | 
-| [Pam's HarvestCraft](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10La | 
+| [Pam's HarvestCraft](http://minecraft.curseforge.com/members/MatrexsVigil/projects) | 1.7.10Lb | 
 | [QuantumFlux](http://minecraft.curseforge.com/mc-mods/228609-quantumflux) | 1.3.2-b4 |
 | [Railcraft](http://minecraft.curseforge.com/mc-mods/51195-railcraft) | 9.8.0.0| 
 | [Redstone Arsenal](http://minecraft.curseforge.com/mc-mods/70631-redstone-arsenal) | 1.1.1 |
