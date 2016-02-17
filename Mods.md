@@ -7,7 +7,7 @@
 | [Bookshelf](http://www.bibliocraftmod.com/) | 1.0.3.146 | 
 | [bspkrsCore](http://minecraft.curseforge.com/mc-mods/59218-bspkrscore) | 6.16 | 
 | [Buildcraft](http://www.mod-buildcraft.com/) | 7.1.14 | 
-| [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.1.13 | 
+| [BuildCraftCompat](http://www.mod-buildcraft.com/) | 7.1.3 | 
 | [ChickenChunks](http://chickenbones.net/Pages/links.html) | 1.3.4.19 | 
 | [CodeChickenCore](http://chickenbones.net/Pages/links.html) | 1.0.7.47 | 
 | [CoFH Core](http://minecraft.curseforge.com/mc-mods/69162-cofhcore) | 3.0.3 | 
