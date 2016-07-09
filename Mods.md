@@ -1,5 +1,6 @@
 | Mod           | Version       |
 | ------------- |-------------:|
+| [Minecraft](https://minecraft.net/en/) | 1.7.10 |
 | [Forge](http://files.minecraftforge.net/) | 10.13.4.1614 |
 | [ArmorStatusHUD](http://minecraft.curseforge.com/mc-mods/225564-armorstatushud) | 1.28 | 
 | [Baubles](http://www.curse.com/mc-mods/minecraft/227083-baubles) | 1.0.1.10 |
